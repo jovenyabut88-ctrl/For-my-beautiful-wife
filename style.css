@@ -1,0 +1,75 @@
+body {
+  background: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+}
+
+#buttonContainer {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.heart {
+  position: absolute;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.tenor-gif-embed {
+  margin-bottom: 15px;
+  display: block;
+  z-index: 10;
+}
+
+.tenor-gif-embed iframe {
+  width: 180px !important;
+  height: 180px !important;
+  display: block;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+h1, #pleadText, #yesBtn, #noBtn {
+  z-index: 10;
+  position: relative;
+}
+
+h1 {
+  color: #ff4d6d;
+  margin: 10px 0;
+}
+
+button {
+  padding: 25px 40px;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+#yesBtn {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background-color: #aaa;
+  color: white;
+  min-width: 100px;
+  min-height: 60px;
+}
+
+#pleadText {
+  font-weight: bold;
+  text-align: center;
+}
